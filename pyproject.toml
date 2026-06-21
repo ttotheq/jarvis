@@ -9,7 +9,7 @@ authors = [{ name = "Ty Quan" }]
 keywords = ["claude-code", "voice-assistant", "speech-to-text", "text-to-speech", "jarvis"]
 dependencies = [
   "pydantic>=2.7",
-  "pydantic-settings>=2.3",
+  "pydantic-settings>=2.14.2",
   "typer>=0.12",
 ]
 
